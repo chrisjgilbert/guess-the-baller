@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+*.log
+.DS_Store
+.env*.local
+
+# Python scraper cache
+scripts/.cache/
+scripts/__pycache__/
+scripts/.venv/
+scripts/failures.json
