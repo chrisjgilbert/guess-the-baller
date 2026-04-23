@@ -1,0 +1,52 @@
+# One Wikipedia article title per line. Lines starting with # are ignored.
+# Keep to men's players with substantial top-5-league careers, ~2000-present.
+Giuseppe Rossi
+Cristiano Ronaldo
+Lionel Messi
+Wayne Rooney
+Steven Gerrard
+Frank Lampard
+Thierry Henry
+Didier Drogba
+Fernando Torres
+Zlatan Ibrahimović
+Andrés Iniesta
+Xavi Hernández
+Iker Casillas
+Carles Puyol
+Gerard Piqué
+Sergio Ramos
+Andrea Pirlo
+Francesco Totti
+Alessandro Del Piero
+Gianluigi Buffon
+Paolo Maldini
+Ronaldinho
+Kaká
+Robert Lewandowski
+Manuel Neuer
+Philipp Lahm
+Bastian Schweinsteiger
+Mesut Özil
+Toni Kroos
+Thomas Müller
+Arjen Robben
+Robin van Persie
+Ruud van Nistelrooy
+Dennis Bergkamp
+Patrick Vieira
+Rio Ferdinand
+John Terry
+Ashley Cole
+Paul Scholes
+Ryan Giggs
+Cesc Fàbregas
+Samuel Eto'o
+Michael Essien
+Yaya Touré
+Kolo Touré
+Luis Suárez
+Edinson Cavani
+Sergio Agüero
+Gabriel Batistuta
+David Villa
