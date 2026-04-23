@@ -5,6 +5,9 @@ out/
 .DS_Store
 .env*.local
 
+# Local Claude Code preview config
+.claude/launch.json
+
 # Python scraper cache
 scripts/.cache/
 scripts/__pycache__/
