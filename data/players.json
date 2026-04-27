@@ -1,0 +1,2875 @@
+[
+  {
+    "id": "alessandro-del-piero",
+    "name": "Alessandro Del Piero",
+    "aliases": [
+      "alessandro del piero",
+      "piero"
+    ],
+    "nationality": "Italy",
+    "position": "Second striker",
+    "dob": "1974-11-09",
+    "seniorCareer": [
+      {
+        "years": "1991–1993",
+        "club": "Padova",
+        "loan": false,
+        "apps": 14,
+        "goals": 1
+      },
+      {
+        "years": "1993–2012",
+        "club": "Juventus",
+        "loan": false,
+        "apps": 513,
+        "goals": 208
+      },
+      {
+        "years": "2012–2014",
+        "club": "Sydney FC",
+        "loan": false,
+        "apps": 48,
+        "goals": 24
+      },
+      {
+        "years": "2014",
+        "club": "Delhi Dynamos",
+        "loan": false,
+        "apps": 10,
+        "goals": 1
+      }
+    ],
+    "totals": {
+      "apps": 585,
+      "goals": 234
+    },
+    "wikipediaTitle": "Alessandro Del Piero"
+  },
+  {
+    "id": "andrea-pirlo",
+    "name": "Andrea Pirlo",
+    "aliases": [
+      "andrea pirlo",
+      "pirlo"
+    ],
+    "nationality": "Italy Olympic",
+    "position": "Midfielder",
+    "dob": "1979-05-19",
+    "seniorCareer": [
+      {
+        "years": "1995–1998",
+        "club": "Brescia",
+        "loan": false,
+        "apps": 47,
+        "goals": 6
+      },
+      {
+        "years": "1998–2001",
+        "club": "Inter Milan",
+        "loan": false,
+        "apps": 22,
+        "goals": 0
+      },
+      {
+        "years": "1999–2000",
+        "club": "Reggina",
+        "loan": true,
+        "apps": 28,
+        "goals": 6
+      },
+      {
+        "years": "2001",
+        "club": "Brescia",
+        "loan": true,
+        "apps": 10,
+        "goals": 0
+      },
+      {
+        "years": "2001–2011",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 284,
+        "goals": 32
+      },
+      {
+        "years": "2011–2015",
+        "club": "Juventus",
+        "loan": false,
+        "apps": 119,
+        "goals": 16
+      },
+      {
+        "years": "2015–2017",
+        "club": "New York City FC",
+        "loan": false,
+        "apps": 60,
+        "goals": 1
+      }
+    ],
+    "totals": {
+      "apps": 570,
+      "goals": 61
+    },
+    "wikipediaTitle": "Andrea Pirlo"
+  },
+  {
+    "id": "andres-iniesta",
+    "name": "Andrés Iniesta",
+    "aliases": [
+      "andres iniesta",
+      "andrés iniesta",
+      "iniesta"
+    ],
+    "nationality": "Catalonia",
+    "position": "Midfielder",
+    "dob": "1984-05-11",
+    "seniorCareer": [
+      {
+        "years": "2000–2003",
+        "club": "Barcelona B",
+        "loan": false,
+        "apps": 49,
+        "goals": 5
+      },
+      {
+        "years": "2002–2018",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 442,
+        "goals": 35
+      },
+      {
+        "years": "2018–2023",
+        "club": "Vissel Kobe",
+        "loan": false,
+        "apps": 114,
+        "goals": 21
+      },
+      {
+        "years": "2023–2024",
+        "club": "Emirates",
+        "loan": false,
+        "apps": 20,
+        "goals": 5
+      }
+    ],
+    "totals": {
+      "apps": 625,
+      "goals": 66
+    },
+    "wikipediaTitle": "Andrés Iniesta"
+  },
+  {
+    "id": "arjen-robben",
+    "name": "Arjen Robben",
+    "aliases": [
+      "arjen robben",
+      "robben"
+    ],
+    "nationality": "Netherlands",
+    "position": "Right winger",
+    "dob": "1984-01-23",
+    "seniorCareer": [
+      {
+        "years": "2000–2002",
+        "club": "Groningen",
+        "loan": false,
+        "apps": 46,
+        "goals": 8
+      },
+      {
+        "years": "2002–2004",
+        "club": "PSV",
+        "loan": false,
+        "apps": 56,
+        "goals": 17
+      },
+      {
+        "years": "2004–2007",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 67,
+        "goals": 15
+      },
+      {
+        "years": "2007–2009",
+        "club": "Real Madrid",
+        "loan": false,
+        "apps": 50,
+        "goals": 11
+      },
+      {
+        "years": "2009–2019",
+        "club": "Bayern Munich",
+        "loan": false,
+        "apps": 201,
+        "goals": 99
+      },
+      {
+        "years": "2020–2021",
+        "club": "Groningen",
+        "loan": false,
+        "apps": 6,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 426,
+      "goals": 150
+    },
+    "wikipediaTitle": "Arjen Robben"
+  },
+  {
+    "id": "ashley-cole",
+    "name": "Ashley Cole",
+    "aliases": [
+      "ashley cole",
+      "cole"
+    ],
+    "nationality": "England",
+    "position": "Left-back",
+    "dob": "1980-12-20",
+    "seniorCareer": [
+      {
+        "years": "1999–2006",
+        "club": "Arsenal",
+        "loan": false,
+        "apps": 156,
+        "goals": 8
+      },
+      {
+        "years": "2000",
+        "club": "Crystal Palace",
+        "loan": true,
+        "apps": 14,
+        "goals": 1
+      },
+      {
+        "years": "2006–2014",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 229,
+        "goals": 7
+      },
+      {
+        "years": "2014–2016",
+        "club": "Roma",
+        "loan": false,
+        "apps": 11,
+        "goals": 0
+      },
+      {
+        "years": "2016–2018",
+        "club": "LA Galaxy",
+        "loan": false,
+        "apps": 89,
+        "goals": 3
+      },
+      {
+        "years": "2019",
+        "club": "Derby County",
+        "loan": false,
+        "apps": 9,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 508,
+      "goals": 19
+    },
+    "wikipediaTitle": "Ashley Cole"
+  },
+  {
+    "id": "bastian-schweinsteiger",
+    "name": "Bastian Schweinsteiger",
+    "aliases": [
+      "bastian schweinsteiger",
+      "schweinsteiger"
+    ],
+    "nationality": "Germany",
+    "position": "Midfielder",
+    "dob": "1984-08-01",
+    "seniorCareer": [
+      {
+        "years": "2001–2005",
+        "club": "Bayern Munich II",
+        "loan": false,
+        "apps": 34,
+        "goals": 2
+      },
+      {
+        "years": "2002–2015",
+        "club": "Bayern Munich",
+        "loan": false,
+        "apps": 342,
+        "goals": 45
+      },
+      {
+        "years": "2015–2017",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 18,
+        "goals": 1
+      },
+      {
+        "years": "2017–2019",
+        "club": "Chicago Fire",
+        "loan": false,
+        "apps": 85,
+        "goals": 8
+      }
+    ],
+    "totals": {
+      "apps": 479,
+      "goals": 56
+    },
+    "wikipediaTitle": "Bastian Schweinsteiger"
+  },
+  {
+    "id": "carles-puyol",
+    "name": "Carles Puyol",
+    "aliases": [
+      "carles puyol",
+      "puyol"
+    ],
+    "nationality": "Spain",
+    "position": "Centre-back",
+    "dob": "1978-04-13",
+    "seniorCareer": [
+      {
+        "years": "1996",
+        "club": "Barcelona C",
+        "loan": false,
+        "apps": 1,
+        "goals": 1
+      },
+      {
+        "years": "1997–1999",
+        "club": "Barcelona B",
+        "loan": false,
+        "apps": 89,
+        "goals": 6
+      },
+      {
+        "years": "1999–2014",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 392,
+        "goals": 12
+      }
+    ],
+    "totals": {
+      "apps": 482,
+      "goals": 19
+    },
+    "wikipediaTitle": "Carles Puyol"
+  },
+  {
+    "id": "cesc-fabregas",
+    "name": "Cesc Fàbregas",
+    "aliases": [
+      "cesc fabregas",
+      "cesc fàbregas",
+      "fabregas",
+      "fàbregas"
+    ],
+    "nationality": "Spain",
+    "position": "Central midfielder",
+    "dob": "1987-05-04",
+    "seniorCareer": [
+      {
+        "years": "2003–2011",
+        "club": "Arsenal",
+        "loan": false,
+        "apps": 212,
+        "goals": 35
+      },
+      {
+        "years": "2011–2014",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 96,
+        "goals": 28
+      },
+      {
+        "years": "2014–2019",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 138,
+        "goals": 15
+      },
+      {
+        "years": "2019–2022",
+        "club": "Monaco",
+        "loan": false,
+        "apps": 54,
+        "goals": 3
+      },
+      {
+        "years": "2022",
+        "club": "Monaco B",
+        "loan": false,
+        "apps": 1,
+        "goals": 0
+      },
+      {
+        "years": "2022–2023",
+        "club": "Como",
+        "loan": false,
+        "apps": 17,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 518,
+      "goals": 81
+    },
+    "wikipediaTitle": "Cesc Fàbregas"
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Cristiano Ronaldo",
+    "aliases": [
+      "cristiano ronaldo",
+      "ronaldo"
+    ],
+    "nationality": "Portugal",
+    "position": "Forward",
+    "dob": "1985-02-05",
+    "seniorCareer": [
+      {
+        "years": "2002–2003",
+        "club": "Sporting CP B",
+        "loan": false,
+        "apps": 2,
+        "goals": 0
+      },
+      {
+        "years": "2002–2003",
+        "club": "Sporting CP",
+        "loan": false,
+        "apps": 25,
+        "goals": 3
+      },
+      {
+        "years": "2003–2009",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 196,
+        "goals": 84
+      },
+      {
+        "years": "2009–2018",
+        "club": "Real Madrid",
+        "loan": false,
+        "apps": 292,
+        "goals": 311
+      },
+      {
+        "years": "2018–2021",
+        "club": "Juventus",
+        "loan": false,
+        "apps": 98,
+        "goals": 81
+      },
+      {
+        "years": "2021–2022",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 40,
+        "goals": 19
+      },
+      {
+        "years": "2023–",
+        "club": "Al-Nassr",
+        "loan": false,
+        "apps": 102,
+        "goals": 98
+      }
+    ],
+    "totals": {
+      "apps": 755,
+      "goals": 596
+    },
+    "wikipediaTitle": "Cristiano Ronaldo"
+  },
+  {
+    "id": "david-villa",
+    "name": "David Villa",
+    "aliases": [
+      "david villa",
+      "villa"
+    ],
+    "nationality": "Asturias",
+    "position": "Striker",
+    "dob": "1981-12-03",
+    "seniorCareer": [
+      {
+        "years": "2000–2001",
+        "club": "Sporting Gijón B",
+        "loan": false,
+        "apps": 36,
+        "goals": 14
+      },
+      {
+        "years": "2001–2003",
+        "club": "Sporting Gijón",
+        "loan": false,
+        "apps": 80,
+        "goals": 38
+      },
+      {
+        "years": "2003–2005",
+        "club": "Real Zaragoza",
+        "loan": false,
+        "apps": 73,
+        "goals": 32
+      },
+      {
+        "years": "2005–2010",
+        "club": "Valencia [ 2 ] [ 3 ]",
+        "loan": false,
+        "apps": 166,
+        "goals": 108
+      },
+      {
+        "years": "2010–2013",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 77,
+        "goals": 33
+      },
+      {
+        "years": "2013–2014",
+        "club": "Atlético Madrid",
+        "loan": false,
+        "apps": 36,
+        "goals": 13
+      },
+      {
+        "years": "2014–2018",
+        "club": "New York City FC",
+        "loan": false,
+        "apps": 117,
+        "goals": 77
+      },
+      {
+        "years": "2014",
+        "club": "Melbourne City",
+        "loan": true,
+        "apps": 4,
+        "goals": 2
+      },
+      {
+        "years": "2019–2020",
+        "club": "Vissel Kobe",
+        "loan": false,
+        "apps": 28,
+        "goals": 13
+      }
+    ],
+    "totals": {
+      "apps": 617,
+      "goals": 330
+    },
+    "wikipediaTitle": "David Villa"
+  },
+  {
+    "id": "dennis-bergkamp",
+    "name": "Dennis Bergkamp",
+    "aliases": [
+      "bergkamp",
+      "dennis bergkamp"
+    ],
+    "nationality": "Netherlands",
+    "position": "Forward attacking midfielder",
+    "dob": "1969-05-10",
+    "seniorCareer": [
+      {
+        "years": "1986–1993",
+        "club": "Ajax",
+        "loan": false,
+        "apps": 185,
+        "goals": 103
+      },
+      {
+        "years": "1993–1995",
+        "club": "Inter Milan",
+        "loan": false,
+        "apps": 52,
+        "goals": 11
+      },
+      {
+        "years": "1995–2006",
+        "club": "Arsenal",
+        "loan": false,
+        "apps": 315,
+        "goals": 87
+      }
+    ],
+    "totals": {
+      "apps": 552,
+      "goals": 201
+    },
+    "wikipediaTitle": "Dennis Bergkamp"
+  },
+  {
+    "id": "didier-drogba",
+    "name": "Didier Drogba",
+    "aliases": [
+      "didier drogba",
+      "drogba"
+    ],
+    "nationality": "Ivory Coast",
+    "position": "Striker",
+    "dob": "1978-03-11",
+    "seniorCareer": [
+      {
+        "years": "1998–2002",
+        "club": "Le Mans",
+        "loan": false,
+        "apps": 64,
+        "goals": 12
+      },
+      {
+        "years": "2002–2003",
+        "club": "Guingamp",
+        "loan": false,
+        "apps": 45,
+        "goals": 20
+      },
+      {
+        "years": "2003–2004",
+        "club": "Marseille",
+        "loan": false,
+        "apps": 35,
+        "goals": 19
+      },
+      {
+        "years": "2004–2012",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 226,
+        "goals": 100
+      },
+      {
+        "years": "2012–2013",
+        "club": "Shanghai Shenhua",
+        "loan": false,
+        "apps": 11,
+        "goals": 8
+      },
+      {
+        "years": "2013–2014",
+        "club": "Galatasaray",
+        "loan": false,
+        "apps": 37,
+        "goals": 15
+      },
+      {
+        "years": "2014–2015",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 28,
+        "goals": 4
+      },
+      {
+        "years": "2015–2016",
+        "club": "Montreal Impact",
+        "loan": false,
+        "apps": 33,
+        "goals": 21
+      },
+      {
+        "years": "2017–2018",
+        "club": "Phoenix Rising",
+        "loan": false,
+        "apps": 21,
+        "goals": 13
+      }
+    ],
+    "totals": {
+      "apps": 500,
+      "goals": 212
+    },
+    "wikipediaTitle": "Didier Drogba"
+  },
+  {
+    "id": "edinson-cavani",
+    "name": "Edinson Cavani",
+    "aliases": [
+      "cavani",
+      "edinson cavani"
+    ],
+    "nationality": "Uruguay Olympic",
+    "position": "Striker",
+    "dob": "1987-02-14",
+    "seniorCareer": [
+      {
+        "years": "2005–2007",
+        "club": "Danubio",
+        "loan": false,
+        "apps": 15,
+        "goals": 5
+      },
+      {
+        "years": "2007–2011",
+        "club": "Palermo",
+        "loan": false,
+        "apps": 109,
+        "goals": 34
+      },
+      {
+        "years": "2010–2011",
+        "club": "Napoli",
+        "loan": true,
+        "apps": 1,
+        "goals": 0
+      },
+      {
+        "years": "2011–2013",
+        "club": "Napoli",
+        "loan": false,
+        "apps": 104,
+        "goals": 78
+      },
+      {
+        "years": "2013–2020",
+        "club": "Paris Saint-Germain",
+        "loan": false,
+        "apps": 200,
+        "goals": 138
+      },
+      {
+        "years": "2020–2022",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 41,
+        "goals": 12
+      },
+      {
+        "years": "2022–2023",
+        "club": "Valencia",
+        "loan": false,
+        "apps": 25,
+        "goals": 5
+      },
+      {
+        "years": "2023–",
+        "club": "Boca Juniors",
+        "loan": false,
+        "apps": 60,
+        "goals": 16
+      }
+    ],
+    "totals": {
+      "apps": 555,
+      "goals": 288
+    },
+    "wikipediaTitle": "Edinson Cavani"
+  },
+  {
+    "id": "fernando-torres",
+    "name": "Fernando Torres",
+    "aliases": [
+      "fernando torres",
+      "torres"
+    ],
+    "nationality": "Spain",
+    "position": "Striker",
+    "dob": "1984-03-20",
+    "seniorCareer": [
+      {
+        "years": "2001–2007",
+        "club": "Atlético Madrid",
+        "loan": false,
+        "apps": 214,
+        "goals": 82
+      },
+      {
+        "years": "2007–2011",
+        "club": "Liverpool",
+        "loan": false,
+        "apps": 102,
+        "goals": 65
+      },
+      {
+        "years": "2011–2015",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 110,
+        "goals": 20
+      },
+      {
+        "years": "2014–2015",
+        "club": "AC Milan",
+        "loan": true,
+        "apps": 10,
+        "goals": 1
+      },
+      {
+        "years": "2015–2016",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 0,
+        "goals": 0
+      },
+      {
+        "years": "2015–2016",
+        "club": "Atlético Madrid",
+        "loan": true,
+        "apps": 49,
+        "goals": 14
+      },
+      {
+        "years": "2016–2018",
+        "club": "Atlético Madrid",
+        "loan": false,
+        "apps": 58,
+        "goals": 13
+      },
+      {
+        "years": "2018–2019",
+        "club": "Sagan Tosu",
+        "loan": false,
+        "apps": 35,
+        "goals": 5
+      }
+    ],
+    "totals": {
+      "apps": 578,
+      "goals": 200
+    },
+    "wikipediaTitle": "Fernando Torres"
+  },
+  {
+    "id": "francesco-totti",
+    "name": "Francesco Totti",
+    "aliases": [
+      "francesco totti",
+      "totti"
+    ],
+    "nationality": "Italy",
+    "position": "Attacking midfielder forward",
+    "dob": "1976-09-27",
+    "seniorCareer": [
+      {
+        "years": "1993–2017",
+        "club": "Roma",
+        "loan": false,
+        "apps": 619,
+        "goals": 250
+      }
+    ],
+    "totals": {
+      "apps": 619,
+      "goals": 250
+    },
+    "wikipediaTitle": "Francesco Totti"
+  },
+  {
+    "id": "frank-lampard",
+    "name": "Frank Lampard",
+    "aliases": [
+      "frank lampard",
+      "lampard"
+    ],
+    "nationality": "England",
+    "position": "Midfielder",
+    "dob": "1978-06-20",
+    "seniorCareer": [
+      {
+        "years": "1995–2001",
+        "club": "West Ham United",
+        "loan": false,
+        "apps": 148,
+        "goals": 24
+      },
+      {
+        "years": "1995–1996",
+        "club": "Swansea City",
+        "loan": true,
+        "apps": 9,
+        "goals": 1
+      },
+      {
+        "years": "2001–2014",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 429,
+        "goals": 147
+      },
+      {
+        "years": "2014–2015",
+        "club": "Manchester City",
+        "loan": false,
+        "apps": 32,
+        "goals": 6
+      },
+      {
+        "years": "2015–2016",
+        "club": "New York City FC",
+        "loan": false,
+        "apps": 29,
+        "goals": 15
+      }
+    ],
+    "totals": {
+      "apps": 647,
+      "goals": 193
+    },
+    "wikipediaTitle": "Frank Lampard"
+  },
+  {
+    "id": "gabriel-batistuta",
+    "name": "Gabriel Batistuta",
+    "aliases": [
+      "batistuta",
+      "gabriel batistuta"
+    ],
+    "nationality": "Argentina",
+    "position": "Striker",
+    "dob": "1969-02-01",
+    "seniorCareer": [
+      {
+        "years": "1988–1989",
+        "club": "Newell's Old Boys",
+        "loan": false,
+        "apps": 24,
+        "goals": 7
+      },
+      {
+        "years": "1989–1990",
+        "club": "River Plate",
+        "loan": false,
+        "apps": 21,
+        "goals": 4
+      },
+      {
+        "years": "1990–1991",
+        "club": "Boca Juniors",
+        "loan": false,
+        "apps": 34,
+        "goals": 13
+      },
+      {
+        "years": "1991–2000",
+        "club": "Fiorentina",
+        "loan": false,
+        "apps": 269,
+        "goals": 168
+      },
+      {
+        "years": "2000–2003",
+        "club": "Roma",
+        "loan": false,
+        "apps": 63,
+        "goals": 30
+      },
+      {
+        "years": "2003",
+        "club": "Inter Milan",
+        "loan": true,
+        "apps": 12,
+        "goals": 2
+      },
+      {
+        "years": "2003–2005",
+        "club": "Al-Arabi",
+        "loan": false,
+        "apps": 21,
+        "goals": 25
+      }
+    ],
+    "totals": {
+      "apps": 444,
+      "goals": 249
+    },
+    "wikipediaTitle": "Gabriel Batistuta"
+  },
+  {
+    "id": "gerard-pique",
+    "name": "Gerard Piqué",
+    "aliases": [
+      "gerard pique",
+      "gerard piqué",
+      "pique",
+      "piqué"
+    ],
+    "nationality": "Spain",
+    "position": "Centre-back",
+    "dob": "1987-02-02",
+    "seniorCareer": [
+      {
+        "years": "2004–2008",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 12,
+        "goals": 0
+      },
+      {
+        "years": "2006–2007",
+        "club": "Zaragoza",
+        "loan": true,
+        "apps": 22,
+        "goals": 2
+      },
+      {
+        "years": "2008–2022",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 397,
+        "goals": 29
+      }
+    ],
+    "totals": {
+      "apps": 431,
+      "goals": 31
+    },
+    "wikipediaTitle": "Gerard Piqué"
+  },
+  {
+    "id": "gianluigi-buffon",
+    "name": "Gianluigi Buffon",
+    "aliases": [
+      "buffon",
+      "gianluigi buffon"
+    ],
+    "nationality": "Italy",
+    "position": "Goalkeeper",
+    "dob": "1978-01-28",
+    "seniorCareer": [
+      {
+        "years": "1995–2001",
+        "club": "Parma",
+        "loan": false,
+        "apps": 168,
+        "goals": 0
+      },
+      {
+        "years": "2001–2018",
+        "club": "Juventus",
+        "loan": false,
+        "apps": 509,
+        "goals": 0
+      },
+      {
+        "years": "2018–2019",
+        "club": "Paris Saint-Germain",
+        "loan": false,
+        "apps": 17,
+        "goals": 0
+      },
+      {
+        "years": "2019–2021",
+        "club": "Juventus",
+        "loan": false,
+        "apps": 17,
+        "goals": 0
+      },
+      {
+        "years": "2021–2023",
+        "club": "Parma",
+        "loan": false,
+        "apps": 43,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 754,
+      "goals": 0
+    },
+    "wikipediaTitle": "Gianluigi Buffon"
+  },
+  {
+    "id": "giuseppe-rossi",
+    "name": "Giuseppe Rossi",
+    "aliases": [
+      "giuseppe rossi",
+      "rossi"
+    ],
+    "nationality": "Italy",
+    "position": "Forward",
+    "dob": "1987-02-01",
+    "seniorCareer": [
+      {
+        "years": "2004–2007",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 5,
+        "goals": 1
+      },
+      {
+        "years": "2006",
+        "club": "Newcastle United",
+        "loan": true,
+        "apps": 11,
+        "goals": 0
+      },
+      {
+        "years": "2007",
+        "club": "Parma",
+        "loan": true,
+        "apps": 19,
+        "goals": 9
+      },
+      {
+        "years": "2007–2013",
+        "club": "Villarreal",
+        "loan": false,
+        "apps": 136,
+        "goals": 54
+      },
+      {
+        "years": "2013–2017",
+        "club": "Fiorentina",
+        "loan": false,
+        "apps": 34,
+        "goals": 16
+      },
+      {
+        "years": "2016",
+        "club": "Levante",
+        "loan": true,
+        "apps": 17,
+        "goals": 6
+      },
+      {
+        "years": "2016–2017",
+        "club": "Celta",
+        "loan": true,
+        "apps": 18,
+        "goals": 4
+      },
+      {
+        "years": "2017–2018",
+        "club": "Genoa",
+        "loan": false,
+        "apps": 9,
+        "goals": 1
+      },
+      {
+        "years": "2020",
+        "club": "Real Salt Lake",
+        "loan": false,
+        "apps": 7,
+        "goals": 1
+      },
+      {
+        "years": "2021–2022",
+        "club": "SPAL",
+        "loan": false,
+        "apps": 14,
+        "goals": 3
+      },
+      {
+        "years": "2023",
+        "club": "SPAL",
+        "loan": false,
+        "apps": 5,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 275,
+      "goals": 95
+    },
+    "wikipediaTitle": "Giuseppe Rossi"
+  },
+  {
+    "id": "iker-casillas",
+    "name": "Iker Casillas",
+    "aliases": [
+      "casillas",
+      "iker casillas"
+    ],
+    "nationality": "Spain",
+    "position": "Goalkeeper",
+    "dob": "1981-05-20",
+    "seniorCareer": [
+      {
+        "years": "1998–1999",
+        "club": "Real Madrid C",
+        "loan": false,
+        "apps": 27,
+        "goals": 0
+      },
+      {
+        "years": "1999–2000",
+        "club": "Real Madrid B",
+        "loan": false,
+        "apps": 4,
+        "goals": 0
+      },
+      {
+        "years": "1999–2015",
+        "club": "Real Madrid",
+        "loan": false,
+        "apps": 510,
+        "goals": 0
+      },
+      {
+        "years": "2015–2020",
+        "club": "Porto",
+        "loan": false,
+        "apps": 116,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 657,
+      "goals": 0
+    },
+    "wikipediaTitle": "Iker Casillas"
+  },
+  {
+    "id": "john-terry",
+    "name": "John Terry",
+    "aliases": [
+      "john terry",
+      "terry"
+    ],
+    "nationality": "England",
+    "position": "Centre-back",
+    "dob": "1980-12-07",
+    "seniorCareer": [
+      {
+        "years": "1998–2017",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 492,
+        "goals": 41
+      },
+      {
+        "years": "2000",
+        "club": "Nottingham Forest",
+        "loan": true,
+        "apps": 6,
+        "goals": 0
+      },
+      {
+        "years": "2017–2018",
+        "club": "Aston Villa",
+        "loan": false,
+        "apps": 32,
+        "goals": 1
+      }
+    ],
+    "totals": {
+      "apps": 530,
+      "goals": 42
+    },
+    "wikipediaTitle": "John Terry"
+  },
+  {
+    "id": "kaka",
+    "name": "Kaká",
+    "aliases": [
+      "kaka",
+      "kaká"
+    ],
+    "nationality": "Brazil",
+    "position": "Attacking midfielder",
+    "dob": "1982-04-22",
+    "seniorCareer": [
+      {
+        "years": "2000–2003",
+        "club": "São Paulo",
+        "loan": false,
+        "apps": 59,
+        "goals": 23
+      },
+      {
+        "years": "2003–2009",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 193,
+        "goals": 70
+      },
+      {
+        "years": "2009–2013",
+        "club": "Real Madrid",
+        "loan": false,
+        "apps": 85,
+        "goals": 23
+      },
+      {
+        "years": "2013–2014",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 30,
+        "goals": 7
+      },
+      {
+        "years": "2014–2017",
+        "club": "Orlando City",
+        "loan": false,
+        "apps": 75,
+        "goals": 24
+      },
+      {
+        "years": "2014",
+        "club": "São Paulo",
+        "loan": true,
+        "apps": 19,
+        "goals": 2
+      }
+    ],
+    "totals": {
+      "apps": 461,
+      "goals": 149
+    },
+    "wikipediaTitle": "Kaká"
+  },
+  {
+    "id": "kolo-toure",
+    "name": "Kolo Touré",
+    "aliases": [
+      "kolo toure",
+      "kolo touré",
+      "toure",
+      "touré"
+    ],
+    "nationality": "Ivory Coast",
+    "position": "Centre-back",
+    "dob": "1981-03-19",
+    "seniorCareer": [
+      {
+        "years": "2002–2009",
+        "club": "Arsenal",
+        "loan": false,
+        "apps": 225,
+        "goals": 9
+      },
+      {
+        "years": "2009–2013",
+        "club": "Manchester City",
+        "loan": false,
+        "apps": 82,
+        "goals": 2
+      },
+      {
+        "years": "2013–2016",
+        "club": "Liverpool",
+        "loan": false,
+        "apps": 46,
+        "goals": 1
+      },
+      {
+        "years": "2016–2017",
+        "club": "Celtic",
+        "loan": false,
+        "apps": 9,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 362,
+      "goals": 12
+    },
+    "wikipediaTitle": "Kolo Touré"
+  },
+  {
+    "id": "lionel-messi",
+    "name": "Lionel Messi",
+    "aliases": [
+      "lionel messi",
+      "messi"
+    ],
+    "nationality": "Argentina",
+    "position": "Forward",
+    "dob": "1987-06-24",
+    "seniorCareer": [
+      {
+        "years": "2003–2004",
+        "club": "Barcelona C",
+        "loan": false,
+        "apps": 10,
+        "goals": 5
+      },
+      {
+        "years": "2004–2005",
+        "club": "Barcelona B",
+        "loan": false,
+        "apps": 22,
+        "goals": 6
+      },
+      {
+        "years": "2004–2021",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 520,
+        "goals": 474
+      },
+      {
+        "years": "2021–2023",
+        "club": "Paris Saint-Germain",
+        "loan": false,
+        "apps": 58,
+        "goals": 22
+      },
+      {
+        "years": "2023–",
+        "club": "Inter Miami",
+        "loan": false,
+        "apps": 60,
+        "goals": 57
+      }
+    ],
+    "totals": {
+      "apps": 670,
+      "goals": 564
+    },
+    "wikipediaTitle": "Lionel Messi"
+  },
+  {
+    "id": "luis-suarez",
+    "name": "Luis Suárez",
+    "aliases": [
+      "luis suarez",
+      "luis suárez",
+      "suarez",
+      "suárez"
+    ],
+    "nationality": "Uruguay Olympic",
+    "position": "Striker",
+    "dob": "1987-01-24",
+    "seniorCareer": [
+      {
+        "years": "2005–2006",
+        "club": "Nacional",
+        "loan": false,
+        "apps": 27,
+        "goals": 10
+      },
+      {
+        "years": "2006–2007",
+        "club": "Groningen",
+        "loan": false,
+        "apps": 29,
+        "goals": 10
+      },
+      {
+        "years": "2007–2011",
+        "club": "Ajax",
+        "loan": false,
+        "apps": 110,
+        "goals": 81
+      },
+      {
+        "years": "2011–2014",
+        "club": "Liverpool",
+        "loan": false,
+        "apps": 110,
+        "goals": 69
+      },
+      {
+        "years": "2014–2020",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 191,
+        "goals": 147
+      },
+      {
+        "years": "2020–2022",
+        "club": "Atlético Madrid",
+        "loan": false,
+        "apps": 67,
+        "goals": 32
+      },
+      {
+        "years": "2022–2023",
+        "club": "Nacional",
+        "loan": false,
+        "apps": 14,
+        "goals": 8
+      },
+      {
+        "years": "2023–2024",
+        "club": "Grêmio",
+        "loan": false,
+        "apps": 45,
+        "goals": 24
+      },
+      {
+        "years": "2024–",
+        "club": "Inter Miami",
+        "loan": false,
+        "apps": 59,
+        "goals": 31
+      }
+    ],
+    "totals": {
+      "apps": 652,
+      "goals": 412
+    },
+    "wikipediaTitle": "Luis Suárez"
+  },
+  {
+    "id": "manuel-neuer",
+    "name": "Manuel Neuer",
+    "aliases": [
+      "manuel neuer",
+      "neuer"
+    ],
+    "nationality": "Germany",
+    "position": "Goalkeeper",
+    "dob": "1986-03-27",
+    "seniorCareer": [
+      {
+        "years": "2004–2006",
+        "club": "Schalke 04 II",
+        "loan": false,
+        "apps": 26,
+        "goals": 0
+      },
+      {
+        "years": "2005–2011",
+        "club": "Schalke 04",
+        "loan": false,
+        "apps": 156,
+        "goals": 0
+      },
+      {
+        "years": "2011–",
+        "club": "Bayern Munich",
+        "loan": false,
+        "apps": 388,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 570,
+      "goals": 0
+    },
+    "wikipediaTitle": "Manuel Neuer"
+  },
+  {
+    "id": "mesut-ozil",
+    "name": "Mesut Özil",
+    "aliases": [
+      "mesut ozil",
+      "mesut özil",
+      "ozil",
+      "özil"
+    ],
+    "nationality": "Germany",
+    "position": "Attacking midfielder",
+    "dob": "1988-10-15",
+    "seniorCareer": [
+      {
+        "years": "2005",
+        "club": "Schalke 04 II",
+        "loan": false,
+        "apps": 1,
+        "goals": 0
+      },
+      {
+        "years": "2006–2008",
+        "club": "Schalke 04",
+        "loan": false,
+        "apps": 30,
+        "goals": 0
+      },
+      {
+        "years": "2008–2010",
+        "club": "Werder Bremen",
+        "loan": false,
+        "apps": 71,
+        "goals": 13
+      },
+      {
+        "years": "2010–2013",
+        "club": "Real Madrid",
+        "loan": false,
+        "apps": 105,
+        "goals": 19
+      },
+      {
+        "years": "2013–2021",
+        "club": "Arsenal",
+        "loan": false,
+        "apps": 184,
+        "goals": 33
+      },
+      {
+        "years": "2021–2022",
+        "club": "Fenerbahçe",
+        "loan": false,
+        "apps": 32,
+        "goals": 8
+      },
+      {
+        "years": "2022–2023",
+        "club": "İstanbul Başakşehir",
+        "loan": false,
+        "apps": 4,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 427,
+      "goals": 73
+    },
+    "wikipediaTitle": "Mesut Özil"
+  },
+  {
+    "id": "michael-essien",
+    "name": "Michael Essien",
+    "aliases": [
+      "essien",
+      "michael essien"
+    ],
+    "nationality": "Ghana",
+    "position": "Midfielder",
+    "dob": "1982-12-03",
+    "seniorCareer": [
+      {
+        "years": "2000–2003",
+        "club": "Bastia",
+        "loan": false,
+        "apps": 66,
+        "goals": 11
+      },
+      {
+        "years": "2003–2005",
+        "club": "Lyon",
+        "loan": false,
+        "apps": 71,
+        "goals": 7
+      },
+      {
+        "years": "2005–2014",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 168,
+        "goals": 17
+      },
+      {
+        "years": "2012–2013",
+        "club": "Real Madrid",
+        "loan": true,
+        "apps": 21,
+        "goals": 2
+      },
+      {
+        "years": "2014–2015",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 20,
+        "goals": 0
+      },
+      {
+        "years": "2015–2016",
+        "club": "Panathinaikos",
+        "loan": false,
+        "apps": 16,
+        "goals": 1
+      },
+      {
+        "years": "2017–2018",
+        "club": "Persib Bandung",
+        "loan": false,
+        "apps": 29,
+        "goals": 5
+      },
+      {
+        "years": "2019–2020",
+        "club": "Sabail",
+        "loan": false,
+        "apps": 14,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 405,
+      "goals": 43
+    },
+    "wikipediaTitle": "Michael Essien"
+  },
+  {
+    "id": "paolo-maldini",
+    "name": "Paolo Maldini",
+    "aliases": [
+      "maldini",
+      "paolo maldini"
+    ],
+    "nationality": "Italy",
+    "position": "Left-back centre-back",
+    "dob": "1968-06-26",
+    "seniorCareer": [
+      {
+        "years": "1984–2009",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 647,
+        "goals": 30
+      }
+    ],
+    "totals": {
+      "apps": 647,
+      "goals": 30
+    },
+    "wikipediaTitle": "Paolo Maldini"
+  },
+  {
+    "id": "patrick-vieira",
+    "name": "Patrick Vieira",
+    "aliases": [
+      "patrick vieira",
+      "vieira"
+    ],
+    "nationality": "France",
+    "position": "Midfielder",
+    "dob": "1976-06-23",
+    "seniorCareer": [
+      {
+        "years": "1993–1995",
+        "club": "Cannes",
+        "loan": false,
+        "apps": 49,
+        "goals": 2
+      },
+      {
+        "years": "1995–1996",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 2,
+        "goals": 0
+      },
+      {
+        "years": "1996–2005",
+        "club": "Arsenal",
+        "loan": false,
+        "apps": 279,
+        "goals": 29
+      },
+      {
+        "years": "2005–2006",
+        "club": "Juventus",
+        "loan": false,
+        "apps": 31,
+        "goals": 5
+      },
+      {
+        "years": "2006–2010",
+        "club": "Inter Milan",
+        "loan": false,
+        "apps": 67,
+        "goals": 6
+      },
+      {
+        "years": "2010–2011",
+        "club": "Manchester City",
+        "loan": false,
+        "apps": 28,
+        "goals": 3
+      }
+    ],
+    "totals": {
+      "apps": 456,
+      "goals": 45
+    },
+    "wikipediaTitle": "Patrick Vieira"
+  },
+  {
+    "id": "paul-scholes",
+    "name": "Paul Scholes",
+    "aliases": [
+      "paul scholes",
+      "scholes"
+    ],
+    "nationality": "England",
+    "position": "Midfielder",
+    "dob": "1974-11-16",
+    "seniorCareer": [
+      {
+        "years": "1993–2011",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 466,
+        "goals": 102
+      },
+      {
+        "years": "2012–2013",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 33,
+        "goals": 5
+      },
+      {
+        "years": "2018",
+        "club": "Royton Town",
+        "loan": false,
+        "apps": 2,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 501,
+      "goals": 107
+    },
+    "wikipediaTitle": "Paul Scholes"
+  },
+  {
+    "id": "philipp-lahm",
+    "name": "Philipp Lahm",
+    "aliases": [
+      "lahm",
+      "philipp lahm"
+    ],
+    "nationality": "Germany",
+    "position": "Right-back left-back midfielder",
+    "dob": "1983-11-11",
+    "seniorCareer": [
+      {
+        "years": "2001–2003",
+        "club": "Bayern Munich II",
+        "loan": false,
+        "apps": 63,
+        "goals": 3
+      },
+      {
+        "years": "2002–2017",
+        "club": "Bayern Munich",
+        "loan": false,
+        "apps": 332,
+        "goals": 12
+      },
+      {
+        "years": "2003–2005",
+        "club": "VfB Stuttgart",
+        "loan": true,
+        "apps": 53,
+        "goals": 2
+      }
+    ],
+    "totals": {
+      "apps": 448,
+      "goals": 17
+    },
+    "wikipediaTitle": "Philipp Lahm"
+  },
+  {
+    "id": "rio-ferdinand",
+    "name": "Rio Ferdinand",
+    "aliases": [
+      "ferdinand",
+      "rio ferdinand"
+    ],
+    "nationality": "England",
+    "position": "Centre-back",
+    "dob": "1978-11-07",
+    "seniorCareer": [
+      {
+        "years": "1995–2000",
+        "club": "West Ham United",
+        "loan": false,
+        "apps": 127,
+        "goals": 2
+      },
+      {
+        "years": "1996–1997",
+        "club": "AFC Bournemouth",
+        "loan": true,
+        "apps": 10,
+        "goals": 0
+      },
+      {
+        "years": "2000–2002",
+        "club": "Leeds United",
+        "loan": false,
+        "apps": 54,
+        "goals": 2
+      },
+      {
+        "years": "2002–2014",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 312,
+        "goals": 7
+      },
+      {
+        "years": "2014–2015",
+        "club": "Queens Park Rangers",
+        "loan": false,
+        "apps": 11,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 514,
+      "goals": 11
+    },
+    "wikipediaTitle": "Rio Ferdinand"
+  },
+  {
+    "id": "robert-lewandowski",
+    "name": "Robert Lewandowski",
+    "aliases": [
+      "lewandowski",
+      "robert lewandowski"
+    ],
+    "nationality": "Poland [",
+    "position": "Striker",
+    "dob": "1988-08-21",
+    "seniorCareer": [
+      {
+        "years": "2005",
+        "club": "Delta Warsaw",
+        "loan": false,
+        "apps": 17,
+        "goals": 4
+      },
+      {
+        "years": "2005–2006",
+        "club": "Legia Warsaw II",
+        "loan": false,
+        "apps": 13,
+        "goals": 2
+      },
+      {
+        "years": "2006",
+        "club": "Znicz Pruszków II",
+        "loan": false,
+        "apps": 4,
+        "goals": 8
+      },
+      {
+        "years": "2006–2008",
+        "club": "Znicz Pruszków",
+        "loan": false,
+        "apps": 59,
+        "goals": 36
+      },
+      {
+        "years": "2008–2010",
+        "club": "Lech Poznań",
+        "loan": false,
+        "apps": 58,
+        "goals": 32
+      },
+      {
+        "years": "2010–2014",
+        "club": "Borussia Dortmund",
+        "loan": false,
+        "apps": 131,
+        "goals": 74
+      },
+      {
+        "years": "2014–2022",
+        "club": "Bayern Munich",
+        "loan": false,
+        "apps": 253,
+        "goals": 238
+      },
+      {
+        "years": "2022–",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 128,
+        "goals": 81
+      }
+    ],
+    "totals": {
+      "apps": 663,
+      "goals": 475
+    },
+    "wikipediaTitle": "Robert Lewandowski"
+  },
+  {
+    "id": "robin-van-persie",
+    "name": "Robin van Persie",
+    "aliases": [
+      "persie",
+      "robin van persie"
+    ],
+    "nationality": "Netherlands",
+    "position": "Striker",
+    "dob": "1983-08-06",
+    "seniorCareer": [
+      {
+        "years": "2001–2004",
+        "club": "Feyenoord",
+        "loan": false,
+        "apps": 61,
+        "goals": 14
+      },
+      {
+        "years": "2004–2012",
+        "club": "Arsenal",
+        "loan": false,
+        "apps": 194,
+        "goals": 96
+      },
+      {
+        "years": "2012–2015",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 86,
+        "goals": 48
+      },
+      {
+        "years": "2015–2018",
+        "club": "Fenerbahçe",
+        "loan": false,
+        "apps": 57,
+        "goals": 25
+      },
+      {
+        "years": "2018–2019",
+        "club": "Feyenoord",
+        "loan": false,
+        "apps": 37,
+        "goals": 21
+      }
+    ],
+    "totals": {
+      "apps": 435,
+      "goals": 204
+    },
+    "wikipediaTitle": "Robin van Persie"
+  },
+  {
+    "id": "ronaldinho",
+    "name": "Ronaldinho",
+    "aliases": [
+      "ronaldinho"
+    ],
+    "nationality": "Brazil Olympic",
+    "position": "Attacking midfielder left winger",
+    "dob": "1980-03-21",
+    "seniorCareer": [
+      {
+        "years": "1998–2001",
+        "club": "Grêmio",
+        "loan": false,
+        "apps": 89,
+        "goals": 47
+      },
+      {
+        "years": "2001–2003",
+        "club": "Paris Saint-Germain",
+        "loan": false,
+        "apps": 55,
+        "goals": 17
+      },
+      {
+        "years": "2003–2008",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 145,
+        "goals": 70
+      },
+      {
+        "years": "2008–2011",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 76,
+        "goals": 20
+      },
+      {
+        "years": "2011–2012",
+        "club": "Flamengo",
+        "loan": false,
+        "apps": 56,
+        "goals": 23
+      },
+      {
+        "years": "2012–2014",
+        "club": "Atlético Mineiro",
+        "loan": false,
+        "apps": 58,
+        "goals": 20
+      },
+      {
+        "years": "2014–2015",
+        "club": "Querétaro",
+        "loan": false,
+        "apps": 25,
+        "goals": 8
+      },
+      {
+        "years": "2015",
+        "club": "Fluminense",
+        "loan": false,
+        "apps": 7,
+        "goals": 0
+      }
+    ],
+    "totals": {
+      "apps": 511,
+      "goals": 205
+    },
+    "wikipediaTitle": "Ronaldinho"
+  },
+  {
+    "id": "ruud-van-nistelrooy",
+    "name": "Ruud van Nistelrooy",
+    "aliases": [
+      "nistelrooy",
+      "ruud van nistelrooy"
+    ],
+    "nationality": "Netherlands",
+    "position": "Striker",
+    "dob": "1976-07-01",
+    "seniorCareer": [
+      {
+        "years": "1993–1997",
+        "club": "Den Bosch",
+        "loan": false,
+        "apps": 69,
+        "goals": 17
+      },
+      {
+        "years": "1997–1998",
+        "club": "Heerenveen",
+        "loan": false,
+        "apps": 31,
+        "goals": 13
+      },
+      {
+        "years": "1998–2001",
+        "club": "PSV Eindhoven",
+        "loan": false,
+        "apps": 67,
+        "goals": 62
+      },
+      {
+        "years": "2001–2006",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 150,
+        "goals": 95
+      },
+      {
+        "years": "2006–2010",
+        "club": "Real Madrid",
+        "loan": false,
+        "apps": 68,
+        "goals": 46
+      },
+      {
+        "years": "2010–2011",
+        "club": "Hamburger SV",
+        "loan": false,
+        "apps": 36,
+        "goals": 12
+      },
+      {
+        "years": "2011–2012",
+        "club": "Málaga",
+        "loan": false,
+        "apps": 28,
+        "goals": 4
+      }
+    ],
+    "totals": {
+      "apps": 449,
+      "goals": 249
+    },
+    "wikipediaTitle": "Ruud van Nistelrooy"
+  },
+  {
+    "id": "ryan-giggs",
+    "name": "Ryan Giggs",
+    "aliases": [
+      "giggs",
+      "ryan giggs"
+    ],
+    "nationality": "Wales",
+    "position": "Left midfielder left winger",
+    "dob": "1973-11-29",
+    "seniorCareer": [
+      {
+        "years": "1990–2014",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 672,
+        "goals": 114
+      }
+    ],
+    "totals": {
+      "apps": 672,
+      "goals": 114
+    },
+    "wikipediaTitle": "Ryan Giggs"
+  },
+  {
+    "id": "samuel-eto-o",
+    "name": "Samuel Eto'o",
+    "aliases": [
+      "eto'o",
+      "samuel eto'o"
+    ],
+    "nationality": "Cameroon",
+    "position": "Striker",
+    "dob": "1981-03-10",
+    "seniorCareer": [
+      {
+        "years": "1997–2000",
+        "club": "Real Madrid",
+        "loan": false,
+        "apps": 3,
+        "goals": 0
+      },
+      {
+        "years": "1997–1998",
+        "club": "Leganés",
+        "loan": true,
+        "apps": 28,
+        "goals": 3
+      },
+      {
+        "years": "1999",
+        "club": "Espanyol",
+        "loan": true,
+        "apps": 0,
+        "goals": 0
+      },
+      {
+        "years": "2000",
+        "club": "Mallorca",
+        "loan": true,
+        "apps": 13,
+        "goals": 6
+      },
+      {
+        "years": "2000–2004",
+        "club": "Mallorca",
+        "loan": false,
+        "apps": 120,
+        "goals": 48
+      },
+      {
+        "years": "2004–2009",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 144,
+        "goals": 108
+      },
+      {
+        "years": "2009–2011",
+        "club": "Inter Milan",
+        "loan": false,
+        "apps": 67,
+        "goals": 33
+      },
+      {
+        "years": "2011–2013",
+        "club": "Anzhi Makhachkala",
+        "loan": false,
+        "apps": 53,
+        "goals": 25
+      },
+      {
+        "years": "2013–2014",
+        "club": "Chelsea",
+        "loan": false,
+        "apps": 21,
+        "goals": 9
+      },
+      {
+        "years": "2014–2015",
+        "club": "Everton",
+        "loan": false,
+        "apps": 14,
+        "goals": 3
+      },
+      {
+        "years": "2015",
+        "club": "Sampdoria",
+        "loan": false,
+        "apps": 18,
+        "goals": 2
+      },
+      {
+        "years": "2015–2018",
+        "club": "Antalyaspor",
+        "loan": false,
+        "apps": 76,
+        "goals": 44
+      },
+      {
+        "years": "2018",
+        "club": "Konyaspor",
+        "loan": false,
+        "apps": 13,
+        "goals": 6
+      },
+      {
+        "years": "2018–2019",
+        "club": "Qatar SC",
+        "loan": false,
+        "apps": 17,
+        "goals": 6
+      }
+    ],
+    "totals": {
+      "apps": 587,
+      "goals": 293
+    },
+    "wikipediaTitle": "Samuel Eto'o"
+  },
+  {
+    "id": "sergio-aguero",
+    "name": "Sergio Agüero",
+    "aliases": [
+      "aguero",
+      "agüero",
+      "sergio aguero",
+      "sergio agüero"
+    ],
+    "nationality": "Argentina",
+    "position": "Striker",
+    "dob": "1988-06-02",
+    "seniorCareer": [
+      {
+        "years": "2003–2006",
+        "club": "Independiente",
+        "loan": false,
+        "apps": 54,
+        "goals": 23
+      },
+      {
+        "years": "2006–2011",
+        "club": "Atlético Madrid",
+        "loan": false,
+        "apps": 175,
+        "goals": 74
+      },
+      {
+        "years": "2011–2021",
+        "club": "Manchester City",
+        "loan": false,
+        "apps": 275,
+        "goals": 184
+      },
+      {
+        "years": "2021",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 4,
+        "goals": 1
+      }
+    ],
+    "totals": {
+      "apps": 508,
+      "goals": 282
+    },
+    "wikipediaTitle": "Sergio Agüero"
+  },
+  {
+    "id": "sergio-ramos",
+    "name": "Sergio Ramos",
+    "aliases": [
+      "ramos",
+      "sergio ramos"
+    ],
+    "nationality": "Spain",
+    "position": "Centre-back right-back",
+    "dob": "1986-03-30",
+    "seniorCareer": [
+      {
+        "years": "2003–2004",
+        "club": "Sevilla Atlético",
+        "loan": false,
+        "apps": 26,
+        "goals": 2
+      },
+      {
+        "years": "2004–2005",
+        "club": "Sevilla",
+        "loan": false,
+        "apps": 39,
+        "goals": 2
+      },
+      {
+        "years": "2005–2021",
+        "club": "Real Madrid",
+        "loan": false,
+        "apps": 469,
+        "goals": 72
+      },
+      {
+        "years": "2021–2023",
+        "club": "Paris Saint-Germain",
+        "loan": false,
+        "apps": 45,
+        "goals": 4
+      },
+      {
+        "years": "2023–2024",
+        "club": "Sevilla",
+        "loan": false,
+        "apps": 28,
+        "goals": 3
+      },
+      {
+        "years": "2025–2026",
+        "club": "Monterrey",
+        "loan": false,
+        "apps": 27,
+        "goals": 6
+      }
+    ],
+    "totals": {
+      "apps": 634,
+      "goals": 89
+    },
+    "wikipediaTitle": "Sergio Ramos"
+  },
+  {
+    "id": "steven-gerrard",
+    "name": "Steven Gerrard",
+    "aliases": [
+      "gerrard",
+      "steven gerrard"
+    ],
+    "nationality": "England",
+    "position": "Midfielder",
+    "dob": "1980-05-30",
+    "seniorCareer": [
+      {
+        "years": "1998–2015",
+        "club": "Liverpool",
+        "loan": false,
+        "apps": 504,
+        "goals": 120
+      },
+      {
+        "years": "2015–2016",
+        "club": "LA Galaxy",
+        "loan": false,
+        "apps": 34,
+        "goals": 5
+      }
+    ],
+    "totals": {
+      "apps": 538,
+      "goals": 125
+    },
+    "wikipediaTitle": "Steven Gerrard"
+  },
+  {
+    "id": "thierry-henry",
+    "name": "Thierry Henry",
+    "aliases": [
+      "henry",
+      "thierry henry"
+    ],
+    "nationality": "France",
+    "position": "Forward",
+    "dob": "1977-08-17",
+    "seniorCareer": [
+      {
+        "years": "1994–1995",
+        "club": "Monaco B",
+        "loan": false,
+        "apps": 19,
+        "goals": 6
+      },
+      {
+        "years": "1994–1999",
+        "club": "Monaco",
+        "loan": false,
+        "apps": 105,
+        "goals": 20
+      },
+      {
+        "years": "1999",
+        "club": "Juventus",
+        "loan": false,
+        "apps": 16,
+        "goals": 3
+      },
+      {
+        "years": "1999–2007",
+        "club": "Arsenal",
+        "loan": false,
+        "apps": 254,
+        "goals": 174
+      },
+      {
+        "years": "2007–2010",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 80,
+        "goals": 35
+      },
+      {
+        "years": "2010–2014",
+        "club": "New York Red Bulls",
+        "loan": false,
+        "apps": 122,
+        "goals": 51
+      },
+      {
+        "years": "2012",
+        "club": "Arsenal",
+        "loan": true,
+        "apps": 4,
+        "goals": 1
+      }
+    ],
+    "totals": {
+      "apps": 600,
+      "goals": 290
+    },
+    "wikipediaTitle": "Thierry Henry"
+  },
+  {
+    "id": "thomas-muller",
+    "name": "Thomas Müller",
+    "aliases": [
+      "muller",
+      "müller",
+      "thomas muller",
+      "thomas müller"
+    ],
+    "nationality": "Germany",
+    "position": "Forward attacking midfielder",
+    "dob": "1989-09-13",
+    "seniorCareer": [
+      {
+        "years": "2007–2009",
+        "club": "Bayern Munich II",
+        "loan": false,
+        "apps": 35,
+        "goals": 16
+      },
+      {
+        "years": "2008–2025",
+        "club": "Bayern Munich",
+        "loan": false,
+        "apps": 503,
+        "goals": 150
+      },
+      {
+        "years": "2025–",
+        "club": "Vancouver Whitecaps FC",
+        "loan": false,
+        "apps": 15,
+        "goals": 11
+      }
+    ],
+    "totals": {
+      "apps": 553,
+      "goals": 177
+    },
+    "wikipediaTitle": "Thomas Müller"
+  },
+  {
+    "id": "toni-kroos",
+    "name": "Toni Kroos",
+    "aliases": [
+      "kroos",
+      "toni kroos"
+    ],
+    "nationality": "Germany",
+    "position": "Midfielder",
+    "dob": "1990-01-04",
+    "seniorCareer": [
+      {
+        "years": "2007–2008",
+        "club": "Bayern Munich II",
+        "loan": false,
+        "apps": 13,
+        "goals": 4
+      },
+      {
+        "years": "2007–2014",
+        "club": "Bayern Munich",
+        "loan": false,
+        "apps": 130,
+        "goals": 13
+      },
+      {
+        "years": "2009–2010",
+        "club": "Bayer Leverkusen",
+        "loan": true,
+        "apps": 43,
+        "goals": 10
+      },
+      {
+        "years": "2014–2024",
+        "club": "Real Madrid",
+        "loan": false,
+        "apps": 306,
+        "goals": 22
+      }
+    ],
+    "totals": {
+      "apps": 492,
+      "goals": 49
+    },
+    "wikipediaTitle": "Toni Kroos"
+  },
+  {
+    "id": "wayne-rooney",
+    "name": "Wayne Rooney",
+    "aliases": [
+      "rooney",
+      "wayne rooney"
+    ],
+    "nationality": "England",
+    "position": "Forward midfielder [ 2 ]",
+    "dob": "1985-10-24",
+    "seniorCareer": [
+      {
+        "years": "2002–2004",
+        "club": "Everton",
+        "loan": false,
+        "apps": 67,
+        "goals": 15
+      },
+      {
+        "years": "2004–2017",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 393,
+        "goals": 183
+      },
+      {
+        "years": "2017–2018",
+        "club": "Everton",
+        "loan": false,
+        "apps": 31,
+        "goals": 10
+      },
+      {
+        "years": "2018–2019",
+        "club": "D.C. United",
+        "loan": false,
+        "apps": 48,
+        "goals": 23
+      },
+      {
+        "years": "2020–2021",
+        "club": "Derby County",
+        "loan": false,
+        "apps": 30,
+        "goals": 6
+      }
+    ],
+    "totals": {
+      "apps": 569,
+      "goals": 237
+    },
+    "wikipediaTitle": "Wayne Rooney"
+  },
+  {
+    "id": "xavi-hernandez",
+    "name": "Xavi Hernández",
+    "aliases": [
+      "hernandez",
+      "hernández",
+      "xavi hernandez",
+      "xavi hernández"
+    ],
+    "nationality": "Catalonia",
+    "position": "Midfielder",
+    "dob": "1980-01-25",
+    "seniorCareer": [
+      {
+        "years": "1997–1999",
+        "club": "Barcelona B",
+        "loan": false,
+        "apps": 55,
+        "goals": 3
+      },
+      {
+        "years": "1998–2015",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 505,
+        "goals": 58
+      },
+      {
+        "years": "2015–2019",
+        "club": "Al Sadd",
+        "loan": false,
+        "apps": 82,
+        "goals": 20
+      }
+    ],
+    "totals": {
+      "apps": 642,
+      "goals": 81
+    },
+    "wikipediaTitle": "Xavi Hernández"
+  },
+  {
+    "id": "yaya-toure",
+    "name": "Yaya Touré",
+    "aliases": [
+      "toure",
+      "touré",
+      "yaya toure",
+      "yaya touré"
+    ],
+    "nationality": "Ivory Coast",
+    "position": "Midfielder",
+    "dob": "1983-05-13",
+    "seniorCareer": [
+      {
+        "years": "2001–2003",
+        "club": "Beveren",
+        "loan": false,
+        "apps": 70,
+        "goals": 3
+      },
+      {
+        "years": "2003–2005",
+        "club": "Metalurh Donetsk",
+        "loan": false,
+        "apps": 33,
+        "goals": 3
+      },
+      {
+        "years": "2005–2006",
+        "club": "Olympiacos",
+        "loan": false,
+        "apps": 20,
+        "goals": 3
+      },
+      {
+        "years": "2006–2007",
+        "club": "Monaco",
+        "loan": false,
+        "apps": 27,
+        "goals": 5
+      },
+      {
+        "years": "2007–2010",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 74,
+        "goals": 4
+      },
+      {
+        "years": "2010–2018",
+        "club": "Manchester City",
+        "loan": false,
+        "apps": 230,
+        "goals": 62
+      },
+      {
+        "years": "2018",
+        "club": "Olympiacos",
+        "loan": false,
+        "apps": 2,
+        "goals": 0
+      },
+      {
+        "years": "2019",
+        "club": "Qingdao Huanghai",
+        "loan": false,
+        "apps": 14,
+        "goals": 2
+      }
+    ],
+    "totals": {
+      "apps": 470,
+      "goals": 82
+    },
+    "wikipediaTitle": "Yaya Touré"
+  },
+  {
+    "id": "zlatan-ibrahimovic",
+    "name": "Zlatan Ibrahimović",
+    "aliases": [
+      "ibrahimovic",
+      "ibrahimović",
+      "zlatan ibrahimovic",
+      "zlatan ibrahimović"
+    ],
+    "nationality": "Sweden",
+    "position": "Striker",
+    "dob": "1981-10-03",
+    "seniorCareer": [
+      {
+        "years": "1999–2001",
+        "club": "Malmö FF",
+        "loan": false,
+        "apps": 40,
+        "goals": 16
+      },
+      {
+        "years": "2001–2004",
+        "club": "Ajax",
+        "loan": false,
+        "apps": 74,
+        "goals": 35
+      },
+      {
+        "years": "2004–2006",
+        "club": "Juventus",
+        "loan": false,
+        "apps": 70,
+        "goals": 23
+      },
+      {
+        "years": "2006–2009",
+        "club": "Inter Milan",
+        "loan": false,
+        "apps": 88,
+        "goals": 57
+      },
+      {
+        "years": "2009–2011",
+        "club": "Barcelona",
+        "loan": false,
+        "apps": 29,
+        "goals": 16
+      },
+      {
+        "years": "2010–2011",
+        "club": "AC Milan",
+        "loan": true,
+        "apps": 29,
+        "goals": 14
+      },
+      {
+        "years": "2011–2012",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 32,
+        "goals": 28
+      },
+      {
+        "years": "2012–2016",
+        "club": "Paris Saint-Germain",
+        "loan": false,
+        "apps": 122,
+        "goals": 113
+      },
+      {
+        "years": "2016–2018",
+        "club": "Manchester United",
+        "loan": false,
+        "apps": 33,
+        "goals": 17
+      },
+      {
+        "years": "2018–2019",
+        "club": "LA Galaxy",
+        "loan": false,
+        "apps": 56,
+        "goals": 52
+      },
+      {
+        "years": "2019–2023",
+        "club": "AC Milan",
+        "loan": false,
+        "apps": 64,
+        "goals": 34
+      }
+    ],
+    "totals": {
+      "apps": 637,
+      "goals": 405
+    },
+    "wikipediaTitle": "Zlatan Ibrahimović"
+  }
+]
